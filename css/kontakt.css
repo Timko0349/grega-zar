@@ -1,0 +1,64 @@
+.kontakt-mreza {
+  display: grid;
+  gap: var(--s6);
+  margin-top: var(--gap-sekcija);
+}
+
+.kontakt-podatki {
+  display: grid;
+  align-content: start;
+  gap: var(--s3);
+  padding: var(--s5);
+  background-color: var(--rumena-100);
+}
+
+.kontakt-podatki__naslov {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.kontakt-podatki__telefon {
+  color: var(--rdeca);
+  font-size: 1.35rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.kontakt-podatki__telefon:hover {
+  text-decoration: underline;
+}
+
+.izbira {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.izbira input[type="checkbox"] {
+  flex: none;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: 0.3rem;
+  accent-color: var(--rdeca);
+}
+
+.izbira label {
+  font-size: 0.9375rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.obrazec__opomba {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+@media (min-width: 56rem) {
+  .kontakt-mreza {
+    grid-template-columns: 20rem 1fr;
+    align-items: start;
+    gap: var(--s6);
+  }
+}

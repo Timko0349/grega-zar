@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kontakt — Okrepčevalnica Grega Žar</title>
+    <meta name="description" content="Kontaktni podatki okrepčevalnice Grega Žar v Spodnjem Dupleku in kontaktni obrazec za vprašanja, naročila in sporočila.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/kontakt.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#vsebina">Preskoči na vsebino</a>
+
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <p class="brand">
+                <a class="brand__name" href="index.html">Grega Žar</a>
+                <span class="brand__meta">Okrepčevalnica · Sp. Duplek<br>Cesta 4. Julija 69</span>
+            </p>
+            <nav class="site-nav" aria-label="Glavna navigacija">
+                <ul class="site-nav__list">
+                    <li><a class="site-nav__link" href="index.html">Domov</a></li>
+                    <li><a class="site-nav__link" href="dejavnost.html">Dejavnost</a></li>
+                    <li><a class="site-nav__link" href="informacije.html">Informacije</a></li>
+                    <li><a class="site-nav__link" href="kontakt.html" aria-current="page">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="vsebina">
+
+        <div class="container">
+
+            <header class="glava-strani">
+                <p class="kicker">Kontakt</p>
+                <h1>Kontakt</h1>
+                <p class="uvod">
+                    Za vprašanja o ponudbi, delovnem času ali naročilih nas lahko
+                    kontaktirate po telefonu. Na voljo je tudi kontaktni obrazec, s
+                    katerim lahko sporočilo oddaš kadar koli.
+                </p>
+            </header>
+
+            <div class="kontakt-mreza">
+
+                <div class="kontakt-podatki">
+                    <h2 class="kontakt-podatki__naslov">Kontaktni podatki</h2>
+                    <p>
+                        Okrepčevalnica Grega Žar<br>
+                        Sp. Duplek, Cesta 4. Julija 69
+                    </p>
+                    <p>
+                        <a class="kontakt-podatki__telefon" href="tel:+38641267363">041 267 363</a>
+                    </p>
+                    <p>
+                        Okrepčevalnica nima elektronskega naslova ali profilov na
+                        družbenih omrežjih, zato je telefon edini neposredni kontakt.
+                        Podatke o odpiralnem času najdeš na podstrani
+                        <a href="informacije.html">Informacije</a>.
+                    </p>
+                </div>
+
+                <section aria-labelledby="obrazec-naslov">
+                    <h2 id="obrazec-naslov">Piši nam</h2>
+                    <p class="uvod">
+                        Izpolni obrazec in oddaj sporočilo. Polja, označena z zvezdico,
+                        so obvezna.
+                    </p>
+
+                    <form class="obrazec" action="#" method="post">
+                        <fieldset>
+                            <legend>Tvoji podatki</legend>
+
+                            <div class="polje">
+                                <label for="ime">Ime in priimek *</label>
+                                <input type="text" id="ime" name="ime" autocomplete="name"
+                                       required minlength="2" maxlength="60">
+                            </div>
+
+                            <div class="polje">
+                                <label for="email">E-poštni naslov *</label>
+                                <input type="email" id="email" name="email" autocomplete="email"
+                                       required maxlength="120" placeholder="ime@primer.si">
+                            </div>
+
+                            <div class="polje">
+                                <label for="telefon">Telefon (neobvezno)</label>
+                                <input type="tel" id="telefon" name="telefon"
+                                       autocomplete="tel" inputmode="tel" maxlength="20"
+                                       pattern="[0-9+ /()-]{6,20}" placeholder="041 000 000">
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Sporočilo</legend>
+
+                            <div class="polje">
+                                <label for="razlog">Razlog za stik *</label>
+                                <select id="razlog" name="razlog" required>
+                                    <option value="">— izberi razlog —</option>
+                                    <option value="narocilo">Naročilo hrane</option>
+                                    <option value="ponudba">Vprašanje o ponudbi</option>
+                                    <option value="delovni-cas">Vprašanje o delovnem času ali lokaciji</option>
+                                    <option value="pohvale">Pohvala ali pripomba</option>
+                                    <option value="drugo">Drugo</option>
+                                </select>
+                            </div>
+
+                            <div class="polje">
+                                <label for="sporocilo">Sporočilo *</label>
+                                <textarea id="sporocilo" name="sporocilo" rows="6"
+                                          required minlength="10" maxlength="1000"></textarea>
+                            </div>
+
+                            <div class="izbira">
+                                <input type="checkbox" id="soglasje" name="soglasje" value="da" required>
+                                <label for="soglasje">
+                                    Strinjam se, da se moji podatki uporabijo izključno za odgovor na to sporočilo.
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <div class="gumbi">
+                            <button class="gumb gumb--primarni" type="submit">Pošlji sporočilo</button>
+                            <button class="gumb gumb--sekundarni" type="reset">Počisti obrazec</button>
+                        </div>
+
+                        <p class="obrazec__opomba">
+                            Obrazec nima strežniške obdelave. Če potrebuješ hiter odgovor,
+                            pokliči na <a href="tel:+38641267363">041 267 363</a>.
+                        </p>
+                    </form>
+                </section>
+
+            </div>
+
+            <section class="sekcija">
+                <h2>Pred obiskom</h2>
+                <p>
+                    Če se odločiš za obisk, preveri še
+                    <a href="informacije.html">odpiralni čas in lokacijo</a>.
+                    Ob nedeljah in praznikih je okrepčevalnica zaprta.
+                </p>
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <div>
+                <p class="site-footer__ime">Grega Žar</p>
+                <p>
+                    Okrepčevalnica<br>
+                    Sp. Duplek, Cesta 4. Julija 69<br>
+                    <a href="tel:+38641267363">041 267 363</a>
+                </p>
+            </div>
+            <nav class="site-footer__nav" aria-label="Navigacija v nogi">
+                <ul>
+                    <li><a href="index.html">Domov</a></li>
+                    <li><a href="dejavnost.html">Dejavnost</a></li>
+                    <li><a href="informacije.html">Informacije</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+            <p class="site-footer__avtorske"><small>&copy; 2026 Okrepčevalnica Grega Žar</small></p>
+        </div>
+    </footer>
+
+</body>
+</html>

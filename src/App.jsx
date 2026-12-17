@@ -1,0 +1,23 @@
+import { Navigate, Route, Routes } from 'react-router-dom'
+import Layout from './components/Layout.jsx'
+import Domov from './pages/Domov.jsx'
+import Dejavnost from './pages/Dejavnost.jsx'
+import Informacije from './pages/Informacije.jsx'
+import Kontakt from './pages/Kontakt.jsx'
+
+function App() {
+  return (
+    <Routes>
+      <Route element={<Layout />}>
+        <Route path="/" element={<Navigate to="/index.html" replace />} />
+        <Route path="/index.html" element={<Domov />} />
+        <Route path="/dejavnost.html" element={<Dejavnost />} />
+        <Route path="/informacije.html" element={<Informacije />} />
+        <Route path="/kontakt.html" element={<Kontakt />} />
+        <Route path="*" element={<Navigate to="/index.html" replace />} />
+      </Route>
+    </Routes>
+  )
+}
+
+export default App

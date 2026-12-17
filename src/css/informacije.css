@@ -1,0 +1,174 @@
+.poudarek {
+  display: grid;
+  gap: var(--s1);
+  padding: var(--s5);
+  background-color: var(--rumena);
+}
+
+.poudarek__oznaka {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.poudarek__vrednost {
+  font-size: clamp(1.6rem, 6vw, 2.25rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.poudarek__opomba {
+  font-size: 0.95rem;
+}
+
+.tabela-ovoj {
+  overflow-x: auto;
+  background-color: var(--white);
+}
+
+.tabela-ovoj table {
+  width: 100%;
+  min-width: 20rem;
+  border-collapse: collapse;
+  font-size: 1.0625rem;
+}
+
+.tabela-ovoj caption {
+  caption-side: top;
+  padding: var(--s4);
+  border-bottom: var(--obroba) solid var(--line);
+  font-size: 0.95rem;
+  font-weight: 800;
+  text-align: left;
+}
+
+.tabela-ovoj thead th {
+  padding: 0.7rem var(--s3);
+  background-color: var(--rumena);
+  border-bottom: var(--obroba) solid var(--ink);
+  color: var(--ink);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.tabela-ovoj tbody th {
+  padding: 0.75rem var(--s3);
+  border-bottom: 1px solid var(--line);
+  font-weight: 600;
+  text-align: center;
+}
+
+.tabela-ovoj tbody td {
+  padding: 0.75rem var(--s3);
+  border-bottom: 1px solid var(--line);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.tabela-ovoj tbody tr:nth-child(even) {
+  background-color: #fdfaf0;
+}
+
+.tabela-ovoj tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.tabela-ovoj tbody tr.zaprto {
+  background-color: var(--rdeca-100);
+}
+
+.tabela-ovoj tbody tr.zaprto td {
+  color: var(--rdeca);
+  font-weight: 800;
+}
+
+.tabela-ovoj tfoot td {
+  padding: 0.85rem var(--s4);
+  background-color: var(--ink);
+  color: var(--cream);
+  font-size: 0.9rem;
+}
+
+.tabela-ovoj tfoot a {
+  color: var(--rumena);
+}
+
+.podatki {
+  display: grid;
+  gap: var(--s3);
+}
+
+.podatek {
+  display: grid;
+  gap: 0.1rem;
+  padding: var(--s4) var(--s5);
+  background-color: var(--white);
+}
+
+.podatek__oznaka {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.podatek__vrednost {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.podatek__vrednost a {
+  text-decoration: none;
+}
+
+.podatek__vrednost a:hover {
+  text-decoration: underline;
+}
+
+.seznam-markirji {
+  display: grid;
+  gap: var(--s2);
+}
+
+.seznam-markirji > li {
+  position: relative;
+  padding-left: 1.7rem;
+}
+
+.seznam-markirji > li::before {
+  content: "▸";
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: var(--rdeca);
+  font-weight: 800;
+}
+
+@media (min-width: 48rem) {
+  .podatki {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--s4);
+  }
+
+  .tabela-ovoj thead th,
+  .tabela-ovoj tbody th,
+  .tabela-ovoj tbody td {
+    padding-inline: var(--s4);
+  }
+
+  .poudarek {
+    padding: var(--s5) var(--s6);
+  }
+}
+
+@media (min-width: 64rem) {
+  .podatki {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import useDokument from '../hooks/useDokument.js'
 import '../css/informacije.css'
 
 const dnevi = [
@@ -120,6 +121,11 @@ function KalkulatorCakanja() {
 }
 
 function Informacije() {
+  useDokument(
+    'Informacije — Okrepčevalnica Grega Žar',
+    'Odpiralni čas, lokacija in pot do okrepčevalnice Grega Žar na bencinski črpalki INA v Spodnjem Dupleku. Odprto od ponedeljka do sobote, ob nedeljah in praznikih zaprto.',
+  )
+
   return (
     <div className="container">
       <header className="glava-strani">

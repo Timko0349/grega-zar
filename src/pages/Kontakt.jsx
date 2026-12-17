@@ -1,7 +1,13 @@
 import { Link } from 'react-router-dom'
+import useDokument from '../hooks/useDokument.js'
 import '../css/kontakt.css'
 
 function Kontakt() {
+  useDokument(
+    'Kontakt — Okrepčevalnica Grega Žar',
+    'Kontaktni podatki okrepčevalnice Grega Žar v Spodnjem Dupleku in kontaktni obrazec za vprašanja, naročila in sporočila.',
+  )
+
   return (
     <div className="container">
       <header className="glava-strani">

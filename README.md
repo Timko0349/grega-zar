@@ -1,16 +1,24 @@
-# React + Vite
+# Okrepčevalnica Grega Žar
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Spletna stran okrepčevalnice, narejena z Reactom in Vite.
 
-Currently, two official plugins are available:
+## Zagon
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+## Ukazi
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- `npm run dev` — razvojni strežnik
+- `npm run build` — produkcijska gradnja v mapo `dist`
+- `npm run preview` — predogled produkcijske gradnje
+- `npm run lint` — preverjanje kode
 
-## Expanding the Oxlint configuration
+## Strani
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- `/index.html` — domov
+- `/dejavnost.html` — dejavnost in dnevna ponudba
+- `/informacije.html` — odpiralni čas, lokacija in kalkulator čakanja
+- `/kontakt.html` — kontaktni podatki in obrazec

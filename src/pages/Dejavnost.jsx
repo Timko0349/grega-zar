@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import useDokument from '../hooks/useDokument.js'
 import '../css/dejavnost.css'
 
 const ponudba = [
@@ -45,6 +46,11 @@ function dvomestno(stevilo) {
 }
 
 function Dejavnost() {
+  useDokument(
+    'Dejavnost — Okrepčevalnica Grega Žar',
+    'Kaj pripravlja okrepčevalnica Grega Žar, komu je namenjena in kako poteka obisk. Hitra hrana, pripravljena sproti, na bencinski črpalki INA v Spodnjem Dupleku.',
+  )
+
   return (
     <div className="container">
       <header className="glava-strani">

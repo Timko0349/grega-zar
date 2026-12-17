@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
+import useDokument from '../hooks/useDokument.js'
 import '../css/index.css'
 
 function dvomestno(stevilo) {
@@ -43,6 +44,11 @@ function PozdravInUra() {
 }
 
 function Domov() {
+  useDokument(
+    'Okrepčevalnica Grega Žar — hitra hrana v Sp. Dupleku',
+    'Okrepčevalnica Grega Žar pripravlja hitro hrano za vse obiskovalce bencinske črpalke INA v Spodnjem Dupleku. Odprto od ponedeljka do sobote.',
+  )
+
   return (
     <>
       <section className="hero" aria-labelledby="naslov-strani">

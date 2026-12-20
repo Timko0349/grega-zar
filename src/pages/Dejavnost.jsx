@@ -1,55 +1,18 @@
 import { Link } from 'react-router-dom'
 import useDokument from '../hooks/useDokument.js'
+import useStoritve from '../hooks/useStoritve.js'
+import StoritevKartica from '../components/StoritevKartica.jsx'
+import Nalaganje from '../components/Nalaganje.jsx'
+import Napaka from '../components/Napaka.jsx'
 import '../css/dejavnost.css'
-
-const ponudba = [
-  {
-    naslov: 'Hamburger',
-    opis: 'Sveže pečen kruhek, meso z žara, solata in hišna omaka.',
-    priprava: '5–7 min',
-    prostaMesta: 8,
-  },
-  {
-    naslov: 'Cheeseburger',
-    opis: 'Enako kot hamburger, a s sirom in rezino paradižnika.',
-    priprava: '5–7 min',
-    prostaMesta: 5,
-  },
-  {
-    naslov: 'Cordon bleu',
-    opis: 'Paniran zrezek, polnjen s sirom in šunko, s prilogo.',
-    priprava: '8–10 min',
-    prostaMesta: 0,
-  },
-  {
-    naslov: 'Pommes',
-    opis: 'Porcija ocvrtega krompirčka, pripravljena sproti.',
-    priprava: '3–4 min',
-    prostaMesta: 12,
-  },
-  {
-    naslov: 'Puranji zrezek',
-    opis: 'Puranji file z žara s prilogo pommesa.',
-    priprava: '8–10 min',
-    prostaMesta: 3,
-  },
-  {
-    naslov: 'Hot dog',
-    opis: 'Hrenovka v žemlji z kečapom, gorčico ali majonezo.',
-    priprava: '4–6 min',
-    prostaMesta: 0,
-  },
-]
-
-function dvomestno(stevilo) {
-  return String(stevilo).padStart(2, '0')
-}
 
 function Dejavnost() {
   useDokument(
     'Dejavnost — Okrepčevalnica Grega Žar',
     'Kaj pripravlja okrepčevalnica Grega Žar, komu je namenjena in kako poteka obisk. Hitra hrana, pripravljena sproti, na bencinski črpalki INA v Spodnjem Dupleku.',
   )
+
+  const { storitve, nalaganje, napaka, ponovi } = useStoritve()
 
   return (
     <div className="container">
@@ -140,26 +103,33 @@ function Dejavnost() {
         </div>
 
         <p>
-          Ponudba se pripravi po naročilu. Spodaj je pregled jedi in
-          števila prostih porcij.
+          Ponudba se pripravi po naročilu. Spodaj je pregled jedi in pijač,
+          ki jih pripravljamo. Za iskanje in filtriranje odpri{' '}
+          <Link to="/ponudba.html">celotno ponudbo</Link>.
         </p>
 
-        <ul className="kartice" id="seznam-dejavnosti">
-          {ponudba.map((jed, indeks) => (
-            <li className="kartica" key={jed.naslov}>
-              <span className="kartica__stevilka" aria-hidden="true">{dvomestno(indeks + 1)}</span>
-              <h3>{jed.naslov}</h3>
-              <p>{jed.opis}</p>
-              <p className="kartica__priprava">Priprava: {jed.priprava}</p>
-              <p className={jed.prostaMesta === 0 ? 'kartica__mesta kartica__mesta--zasedeno' : 'kartica__mesta'}>
-                Na voljo še: {jed.prostaMesta}
-              </p>
-            </li>
-          ))}
-        </ul>
+        {nalaganje && <Nalaganje besedilo="Nalagam dnevno ponudbo …" />}
 
-        {ponudba.length === 0 && (
+        {!nalaganje && napaka && <Napaka sporocilo={napaka} naPonovi={ponovi} />}
+
+        {!nalaganje && !napaka && storitve.length === 0 && (
           <p className="uvod">Trenutno ni objavljene ponudbe.</p>
+        )}
+
+        {!nalaganje && !napaka && storitve.length > 0 && (
+          <>
+            <div className="storitve-mreza">
+              {storitve.map((storitev) => (
+                <StoritevKartica key={storitev.id} storitev={storitev} />
+              ))}
+            </div>
+
+            <p>
+              <Link className="gumb gumb--sekundarni" to="/ponudba.html">
+                Celotna ponudba s filtri
+              </Link>
+            </p>
+          </>
         )}
       </section>
     </div>

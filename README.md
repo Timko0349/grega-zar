@@ -37,3 +37,13 @@ npm run dev
 - `/informacije.html` — odpiralni čas, lokacija in kalkulator čakanja
 - `/kontakt.html` — kontaktni podatki in obrazec
 - neznane poti — stran 404
+
+## API
+
+Podatki so shranjeni v `db.json` in jih streže JSON Server (`npm run api`):
+
+- `GET /storitve` — seznam vseh storitev
+- `GET /storitve/:id` — posamezna storitev
+
+Vključenih je 18 storitev v 4 kategorijah (Burgerji, Glavne jedi, Priloge, Pijače).
+Naslov API-ja lahko spremeniš z okoljsko spremenljivko `VITE_API_URL` (privzeto `http://localhost:3001`).

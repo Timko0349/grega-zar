@@ -1,0 +1,97 @@
+.povezava-nazaj {
+  margin-top: var(--s5);
+  font-weight: 700;
+}
+
+.storitev-podrobno {
+  display: grid;
+  gap: var(--s6);
+  margin-top: var(--s5);
+}
+
+.storitev-podrobno__slika-ovoj {
+  overflow: hidden;
+  background-color: var(--rumena-100);
+  border: var(--obroba) solid var(--ink);
+  border-radius: var(--radius);
+  box-shadow: var(--senca);
+}
+
+.storitev-podrobno__slika {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.storitev-podrobno__vsebina {
+  display: grid;
+  align-content: start;
+  gap: var(--s3);
+}
+
+.storitev-podrobno__oznake {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s3);
+}
+
+.storitev-podrobno__kategorija {
+  color: var(--rdeca);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.storitev-podrobno__cena {
+  color: var(--rdeca);
+  font-size: clamp(1.6rem, 4vw, 2rem);
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.storitev-podrobno__opis {
+  font-size: 1.075rem;
+}
+
+.storitev-podrobno__podatki {
+  display: grid;
+  gap: var(--s3);
+  margin: var(--s3) 0 0;
+}
+
+.storitev-podrobno__podatki > div {
+  display: grid;
+  gap: 0.1rem;
+  padding: var(--s3) var(--s4);
+  background-color: var(--white);
+  border: var(--obroba) solid var(--ink);
+  border-radius: var(--radius);
+}
+
+.storitev-podrobno__podatki dt {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.storitev-podrobno__podatki dd {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+@media (min-width: 48rem) {
+  .storitev-podrobno {
+    grid-template-columns: 1fr 1.15fr;
+    align-items: start;
+    gap: var(--s7);
+  }
+
+  .storitev-podrobno__podatki {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

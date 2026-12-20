@@ -16,6 +16,7 @@ function Footer() {
           <ul>
             <li><Link to="/index.html">Domov</Link></li>
             <li><Link to="/dejavnost.html">Dejavnost</Link></li>
+            <li><Link to="/ponudba.html">Ponudba</Link></li>
             <li><Link to="/informacije.html">Informacije</Link></li>
             <li><Link to="/kontakt.html">Kontakt</Link></li>
           </ul>

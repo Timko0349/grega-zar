@@ -3,6 +3,7 @@ import { Link, NavLink } from 'react-router-dom'
 const povezave = [
   { pot: '/index.html', naziv: 'Domov' },
   { pot: '/dejavnost.html', naziv: 'Dejavnost' },
+  { pot: '/ponudba.html', naziv: 'Ponudba' },
   { pot: '/informacije.html', naziv: 'Informacije' },
   { pot: '/kontakt.html', naziv: 'Kontakt' },
 ]

@@ -6,6 +6,7 @@ import Ponudba from './pages/Ponudba.jsx'
 import Storitev from './pages/Storitev.jsx'
 import Informacije from './pages/Informacije.jsx'
 import Kontakt from './pages/Kontakt.jsx'
+import StranNeObstaja from './pages/StranNeObstaja.jsx'
 
 function App() {
   return (
@@ -19,7 +20,7 @@ function App() {
         <Route path="/ponudba/:id" element={<Storitev />} />
         <Route path="/informacije.html" element={<Informacije />} />
         <Route path="/kontakt.html" element={<Kontakt />} />
-        <Route path="*" element={<Navigate to="/index.html" replace />} />
+        <Route path="*" element={<StranNeObstaja />} />
       </Route>
     </Routes>
   )

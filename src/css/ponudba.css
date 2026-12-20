@@ -1,0 +1,49 @@
+.filtri {
+  margin-top: var(--s6);
+  padding: var(--s5);
+  background-color: var(--white);
+  border: var(--obroba) solid var(--ink);
+  border-radius: var(--radius);
+  box-shadow: var(--senca);
+}
+
+.filtri__mreza {
+  display: grid;
+  gap: var(--s4);
+}
+
+.filtri__iskanje {
+  grid-column: 1 / -1;
+}
+
+.filtri__noga {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s3);
+  margin-top: var(--s5);
+  padding-top: var(--s4);
+  border-top: 2px dashed var(--line);
+}
+
+.filtri__stevec {
+  margin: 0;
+  font-weight: 600;
+}
+
+@media (min-width: 48rem) {
+  .filtri__mreza {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 64rem) {
+  .filtri {
+    padding: var(--s6);
+  }
+
+  .filtri__mreza {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

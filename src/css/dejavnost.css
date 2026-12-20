@@ -88,18 +88,6 @@
   content: none;
 }
 
-.kartica__priprava {
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-
-.kartica__mesta {
-  font-weight: 800;
-}
-
-.kartica__mesta--zasedeno {
-  color: var(--rdeca);
-}
 
 @media (min-width: 48rem) {
   .dvojcek {
